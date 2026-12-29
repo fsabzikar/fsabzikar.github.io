@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Farzad Sabzikar | Associate Professor of Statistics, Iowa State University</title>
+<meta name="description" content="Farzad Sabzikar studies stochastic processes with memory and heavy tails, time series, and the mathematics of machine learning.">
+<meta name="claude:search" content="Farzad Sabzikar studies stochastic processes with memory and heavy tails, time series, and the mathematics of machine learning. Page of an academic website in navy, cardinal and gold.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Farzad Sabzikar | Associate Professor of Statistics, Iowa State University">
+<meta property="og:description" content="Farzad Sabzikar studies stochastic processes with memory and heavy tails, time series, and the mathematics of machine learning.">
+<link rel="canonical" href="https://fsabzikar.github.io/">
+<meta property="og:url" content="https://fsabzikar.github.io/">
+<meta property="og:image" content="https://fsabzikar.github.io/assets/farzad-sabzikar.jpg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<nav class="top" aria-label="Main"><div class="wrap"><a class="logo" href="index.html">Farzad Sabzikar</a><button id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button><ul id="menu"><li><a href="index.html" aria-current=page>Home</a></li><li><a href="research.html">Research</a></li><li><a href="publications.html">Publications</a></li><li><a href="teaching.html">Teaching</a></li><li><a href="students.html">Students</a></li><li><a href="talks.html">Talks</a></li><li><a href="cv.html">CV</a></li><li><a href="contact.html">Contact</a></li></ul></div></nav>
+<main id="main">
+<header class="hero"><div class="wrap"><div>
+<h1>Farzad Sabzikar</h1>
+<p class="role">Associate Professor of Statistics, Iowa State University</p>
+<p class="bio">My research lies at the interface of probability, stochastic processes, time series, and machine learning. I develop mathematical and statistical methods for systems with memory, heavy tails, and multiscale dependence.</p>
+<div class="btns"><a class="btn" href="research.html">Explore my research</a><a class="btn ghost" href="publications.html">Publications</a><a class="btn ghost" href="assets/farzad-sabzikar-cv.pdf">CV (PDF)</a></div>
+</div><div class="portrait"><img src="assets/farzad-sabzikar.jpg" width="361" height="443" alt="Portrait of Farzad Sabzikar"></div></div></header>
+
+<section class="lab" aria-labelledby="lab-h"><div class="wrap">
+<div class="head"><h2 id="lab-h">See the mathematics move</h2>
+<div class="tabs" role="group" aria-label="Choose a simulation"><button type="button" data-view="paths" aria-pressed="true">Memory and tempering</button><button type="button" data-view="escape" aria-pressed="false">Noise and optimization</button></div></div>
+<canvas id="sim" role="img" aria-label="Simulated sample path of tempered fractional motion, compared with the untempered path built from the same noise."></canvas>
+<div class="controls" data-for="paths">
+<label for="H">Memory, H = <output id="Ho" for="H">0.70</output><input id="H" type="range" min="0.2" max="0.9" step="0.05" value="0.7"></label>
+<label for="L">Tempering, λ = <output id="Lo" for="L">0.50</output><input id="L" type="range" min="0" max="3" step="0.05" value="0.5"></label>
+<label for="A">Tail index, α = <output id="Ao" for="A">2.00</output><input id="A" type="range" min="1.2" max="2" step="0.05" value="2"></label>
+<button class="btn" type="button" id="fresh">New path</button></div>
+<p class="note" data-for="paths">The <b>gold path</b> is a tempered fractional motion. The <i>grey path</i> uses the same random noise without tempering. Raise λ and the distant past fades, so the path stops wandering. Lower α below 2 and the noise becomes heavy-tailed, with sudden jumps.</p>
+<div class="controls" data-for="escape" hidden><p class="counts"><span class="g">Gaussian: <span id="cg">0</span> of 60 escaped</span><span class="r">Heavy-tailed: <span id="ch">0</span> of 60 escaped</span><span>Step <span id="cs">0</span></span></p>
+<button class="btn" type="button" id="run">Run</button></div>
+<p class="note" data-for="escape" hidden>Both groups follow gradient descent from the shallow valley, one with Gaussian noise and one with tempered heavy-tailed noise of the same scale. Occasional large jumps help the second group cross the barrier. This is a simplified, live simulation with independent noise, so every run differs.</p>
+<noscript><p class="note">The interactive simulations need JavaScript.</p></noscript>
+</div></section>
+
+<section class="band"><div class="wrap two"><div><h2>Recent papers</h2>
+<ol class="list">
+<li><span class="y">To appear</span><div><span class="t">Modeling fire weather index dynamics using a fractional Gaussian noise–driven stochastic differential equation framework</span><span class="s">Moradi, H., Marino, S., <strong>Sabzikar, F.</strong>, and Dinov, I.</span><span class="s"><em>Stochastic Environmental Research and Risk Assessment</em>, accepted</span></div></li>
+<li><span class="y">2025</span><div><a class="t" href="https://biophysmath.ptm.org.pl/article/143908-testing-of-tempered-fractional-brownian-motions">Testing of tempered fractional Brownian motions</a><span class="s">Macioszek, K., <strong>Sabzikar, F.</strong>, and Burnecki, K.</span><span class="s"><em>BioPhysMath</em>, article 143908, 1–23</span></div></li>
+<li><span class="y">2024</span><div><a class="t" href="https://doi.org/10.1080/07474938.2024.2380704">Boosting the HP filter for trending time series with long-range dependence</a><span class="s">Biswas, E., <strong>Sabzikar, F.</strong>, and Phillips, P. C. B.</span><span class="s"><em>Econometric Reviews</em>, 1–39</span></div></li>
+<li><span class="y">2023</span><div><a class="t" href="https://doi.org/10.1111/jtsa.12667">Tempered functional time series</a><span class="s"><strong>Sabzikar, F.</strong> and Kokoszka, P.</span><span class="s"><em>Journal of Time Series Analysis</em>, 44, 280–293</span></div></li>
+</ol>
+<p style="margin-top:20px"><a href="publications.html">All publications</a></p></div>
+<div><h2>News</h2><ul class="plainlist">
+<li><strong>Spring 2027</strong><span>Evan Hart, Kazeem B. Ogunsusi, and Chunwei Sun join the group as Ph.D. students.</span></li>
+<li><strong>Fall 2026</strong><span>Teaching STAT 5615, Time Series Analysis, and STAT 3420.</span></li>
+<li><strong>August 2025</strong><span>Honorary Visiting Associate Professor at Macquarie University, Sydney.</span></li>
+<li><strong>Since 2024</strong><span>Associate Editor, <em>Computational Statistics</em>.</span></li></ul></div></div></section>
+
+<section class="band pale"><div class="wrap"><div class="callout"><h2>Interested in working with me?</h2><p>I welcome contact from students and researchers interested in probability, stochastic modeling, time series, and machine learning theory.</p><p><a href="students.html">Information for students</a></p></div></div></section>
+</main>
+<footer><div class="wrap"><div><p><strong>Farzad Sabzikar</strong></p><p>Department of Statistics, Iowa State University</p><p><a href="mailto:sabzikar@iastate.edu">sabzikar@iastate.edu</a></p></div>
+<ul><li><a href="https://scholar.google.com/citations?user=KMBTJJoAAAAJ&amp;hl=en">Google Scholar</a></li><li><a href="https://orcid.org/0000-0003-0086-4776">ORCID</a></li><li><a href="https://www.stat.iastate.edu/people/farzad-sabzikar">Department profile</a></li></ul>
+<small>This is a personal academic website, not an official Iowa State University page. Updated December 2026.</small></div></footer>
+<script src="js/main.js"></script><script src="js/lab.js"></script>
+</body>
+</html>
