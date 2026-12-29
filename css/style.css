@@ -70,6 +70,7 @@ section.band{padding:64px 0}section.band.pale{background:var(--pale)}
 .list .s{display:block;color:var(--mute);font-size:.95rem;margin-top:4px}
 .plainlist li{padding:14px 0;border-bottom:1px solid var(--line)}.plainlist li:last-child{border:0}
 .plainlist strong{color:var(--navy)}.plainlist span{display:block;color:var(--mute);font-size:.95rem}
+.names li{padding:4px 0}.names strong{color:var(--navy)}
 .dots li{padding-left:22px;position:relative;margin-bottom:10px}.dots li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--red)}
 .callout{background:var(--gold-soft);border:1px solid #ead9a5;border-radius:12px;padding:24px 28px}.callout p:last-child{margin:0}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:40px}
